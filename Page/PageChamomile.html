@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Страница Розы</title>
+
+    <style>
+      body {
+        background: #336cf2;
+        background: radial-gradient(circle, rgba(51, 108, 242, 0.34) 10%, rgba(208, 161, 255, 0.69) 23%, rgba(222, 78, 133, 0.51) 79%, rgba(255, 0, 94, 0.46) 83%);
+        background-color: #f5f5f5;
+        padding: 20px;
+      }
+      .content-container {
+        background: white;
+        border: 2px solid #e0e0e0;
+        border-radius: 8px;
+        padding: 20px;
+        text-align: center;
+        font-size: 24px;
+        font-weight: bold;
+        color: rgb(0, 0, 0);
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      img {
+        height: 300px;
+        width: 300px;
+        border-radius: 8px;
+        object-fit: cover;
+      }
+
+      p {
+        font-size: 25px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS',
+          sans-serif;
+        margin: 15px 0;
+        line-height: 1.4;
+      }
+
+      #text_chamomile {
+        width: 500px;
+        padding: 12px 40px 12px 15px;
+        font-size: 10px;
+        background-color: #e0e0e0;
+        border-radius: 8px;
+        outline: dashed rgb(245, 100, 124);
+        transition: border-color 0.3s ease;
+        margin: 0 auto;
+      }
+
+      #Go_back {
+        padding: 10px 20px;
+        background-color: #ff6b95;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-bottom: 20px;
+        font-size: 16px;
+        transition: background-color 0.3s ease;
+      }
+
+      #Go_back:hover {
+        background-color: #e55a82;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="Go_back">Вернуться на главную</button>
+
+    <div class="content-container">
+      <div id="text_chamomile">
+        <p>Что такое роза?</p>
+        <p>
+          Роза — это род растений из семейства Розовые, который включает
+          множество видов и сортов, широко известных как садовые розы. Также под
+          этим названием могут подразумеваться различные символические значения
+          (например, как символ красоты:)
+        </p>
+      </div>
+
+      <img
+        src="https://content2.flowwow-images.com/data/flowers/1000x1000/03/1761980531_49886703.jpg"
+        alt="Букет роз"
+      />
+    </div>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const Go_back = document.getElementById('Go_back');
+
+        if (Go_back) {
+          Go_back.addEventListener('click', () => {
+            window.location.href = 'MainPage.html';
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
